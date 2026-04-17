@@ -176,7 +176,7 @@ export function Footer() {
             {/* CTA button — GSAP pop-in */}
             <div ref={ctaWrapRef} style={{ opacity: 0 }}>
               <motion.a
-                href="mailto:hello@maker.build"
+                href="mailto:yuuvarit@gmail.com"
                 data-cursor-hover
                 whileHover={{ scale: 1.03, y: -3 }}
                 whileTap={{ scale: 0.97 }}
